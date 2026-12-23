@@ -1,3 +1,5 @@
+<img src="https://tomasmprado.github.io/OpenShelf/icon.png" width="96" height="96" alt="OpenShelf icon">
+
 # tomasmprado/tap
 
 Homebrew tap for [OpenShelf](https://github.com/tomasmprado/OpenShelf), a Mac app for your Goodreads library.
