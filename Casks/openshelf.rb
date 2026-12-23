@@ -1,6 +1,6 @@
 cask "openshelf" do
-  version "3.7.0"
-  sha256 "520552bfe3968a2729fb906df4fd6b275e4c88e185af75e5a778f11314dc6258"
+  version "3.8.0"
+  sha256 "90218677d7d8808ef36de02adcd47a8bfe8b9b36343d45275c76d2a4ac079267"
 
   url "https://github.com/tomasmprado/OpenShelf/releases/download/v#{version}/OpenShelf.dmg"
   name "OpenShelf"
